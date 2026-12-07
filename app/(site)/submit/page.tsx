@@ -9,7 +9,7 @@ export default function SubmitPage() {
   return (
     <main className="v2-tickets">
       <section className="v2-tickets__hero" aria-labelledby="submission-title">
-        <Image src="/images/v2/the-crowd.jpg" alt="A short film projected for the Filmshow audience in Brooklyn" fill priority sizes="100vw" />
+        <Image src="/images/v2/submission-screening.webp" alt="" fill preload unoptimized />
         <div className="v2-tickets__shade" />
         <div className="v2-tickets__heading">
           <p className="v2-kicker">Filmshow / Volume 2</p>
