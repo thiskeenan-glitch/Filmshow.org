@@ -1,13 +1,10 @@
+import { publicPageMetadata } from "@/lib/public-site-seo";
 
 import { ArrowIcon } from "@/components/arrow-icon";
 import Image from "next/image";
 import Link from "next/link";
 
-export const metadata = {
-  alternates: { canonical: "/archive/toy-gun-premiere" },
-  title: "Toy Gun Premiere Archive",
-  description: "The Toy Gun premiere, before Filmshow Volume 1.",
-};
+export const metadata = publicPageMetadata("/archive/toy-gun-premiere", "Toy Gun Premiere | Filmshow Archive", "Explore the Toy Gun premiere, the screening that preceded Filmshow Volume 1.");
 
 export default function ToyGunPremierePage() {
   return (

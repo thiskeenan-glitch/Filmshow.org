@@ -17,7 +17,6 @@ const nextConfig: NextConfig = {
       { source: "/news", destination: "/archive", permanent: true },
       { source: "/sponsors", destination: "/#partners", permanent: true },
       { source: "/gallery", destination: "/#photos", permanent: true },
-      { source: "/submit", destination: "https://filmfreeway.com/TheFilmShow", permanent: true },
       { source: "/concepts/:path*", destination: "/", permanent: true },
       { source: "/originals", destination: "/#take-part", permanent: true },
       { source: "/live", destination: "/tickets", permanent: true },

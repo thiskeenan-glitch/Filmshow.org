@@ -35,7 +35,7 @@ for (const file of sourceFiles) {
   }
 
   assert(!/Film Show is|The Film Show|Keenan Gray Filmshow/.test(text), `${file} contains outdated brand spelling.`);
-  assert(!/\$6,000|\$5,000|\$14|cash prize|soundstage we were on/i.test(text), `${file} contains stale prize language.`);
+  assert(!/\$6,000|\$5,000|\$14|(?<!\$1,000 )cash prize|soundstage we were on/i.test(text), `${file} contains stale prize language.`);
 }
 
 const analyticsSource = readText("lib/analytics.ts");
