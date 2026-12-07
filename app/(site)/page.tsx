@@ -1,3 +1,4 @@
+import { publicPageMetadata, filmshowJsonLd } from "@/lib/public-site-seo";
 
 import { ArrowIcon } from "@/components/arrow-icon";
 import { IntroBackground } from "@/components/v2/intro-background";
@@ -9,15 +10,12 @@ import { DoorTrailer } from "@/components/v2/door-trailer";
 
 
 
-export const metadata = {
-  title: "Filmshow | Short Films and Live Theater",
-  description: "Short films and live theater in Brooklyn, New York. Explore past shows, submit your film, and join the next Filmshow.",
-  alternates: { canonical: "/" },
-};
+export const metadata = publicPageMetadata("/", "Filmshow | Short Films & Live Theater in Brooklyn, NYC", "Filmshow combines independent short films and live experimental theater in Brooklyn, New York. Explore past shows, submit your film, and discover the next Filmshow.");
 
 export default function FilmshowHome() {
   return (
     <main>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(filmshowJsonLd).replace(/</g, "\\u003c") }} />
       <DoorTrailer />
 
       <section id="experience" className="v2-intro">
@@ -27,8 +25,8 @@ export default function FilmshowHome() {
         <h1>IT&apos;S IN<br />THE <em>NAME.</em></h1>
         <div className="v2-intro__copy">
           <p>
-            Filmshow is a live show that combines award winning short films
-            and live experimental theater to create an entirely new peice of
+            Filmshow is a live show that combines award-winning short films
+            and live experimental theater to create an entirely new piece of
             art. A filmshow if you will.
           </p>
           <p>

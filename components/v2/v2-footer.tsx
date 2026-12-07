@@ -10,7 +10,7 @@ export function V2Footer() {
       <p>Short films and live theater.<br />Brooklyn, New York.</p>
       <div className="v2-footer__links">
         <Link href="/archive">Archive</Link>
-        <a href="https://filmfreeway.com/TheFilmShow" target="_blank" rel="noreferrer">Submit a film</a>
+        <Link href="/submit">Submit a film</Link>
         <Link href="/tickets">Tickets</Link>
       </div>
       <span>© {new Date().getFullYear()} Filmshow</span>

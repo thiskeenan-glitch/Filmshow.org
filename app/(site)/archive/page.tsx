@@ -1,13 +1,10 @@
+import { publicPageMetadata } from "@/lib/public-site-seo";
 
 import { ArrowIcon } from "@/components/arrow-icon";
 import Image from "next/image";
 import Link from "next/link";
 
-export const metadata = {
-  alternates: { canonical: "/archive" },
-  title: "Archive",
-  description: "The Filmshow archive, volume by volume.",
-};
+export const metadata = publicPageMetadata("/archive", "Past Shows & Film Screenings | Filmshow", "Explore Filmshow's Brooklyn short film screenings and live theater events, including Volume 1 and the Toy Gun premiere.");
 
 export default function ArchivePage() {
   return (

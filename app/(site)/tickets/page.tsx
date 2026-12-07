@@ -1,14 +1,10 @@
+import { publicPageMetadata } from "@/lib/public-site-seo";
 
 import { ArrowIcon } from "@/components/arrow-icon";
-import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 
-export const metadata: Metadata = {
-  alternates: { canonical: "/tickets" },
-  title: "Tickets | Filmshow",
-  description: "Filmshow V2 tickets will be announced soon. V1 sold 225 tickets. Short films and live experimental theater in Brooklyn.",
-};
+export const metadata = publicPageMetadata("/tickets", "Volume 2 Tickets | Filmshow", "Get updates on tickets for Filmshow Volume 2, a live short film and experimental theater experience in Brooklyn, NYC.");
 
 export default function TicketsPage() {
   return (

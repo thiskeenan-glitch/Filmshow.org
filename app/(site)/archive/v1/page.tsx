@@ -1,3 +1,4 @@
+import { publicPageMetadata } from "@/lib/public-site-seo";
 
 import { ArrowIcon } from "@/components/arrow-icon";
 import { BackgroundVideo } from "@/components/v2/background-video";
@@ -5,11 +6,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { v1Films, v1Gallery } from "@/lib/v2-archive";
 
-export const metadata = {
-  alternates: { canonical: "/archive/v1" },
-  title: "Volume 1 Archive",
-  description: "Filmshow Volume 1 — October 3, 2026 in Brooklyn, New York.",
-};
+export const metadata = publicPageMetadata("/archive/v1", "Volume 1: Short Films & Live Theater in Brooklyn | Filmshow", "Explore the films, filmmakers and photos from Filmshow Volume 1, held October 3, 2026 in Brooklyn, New York.");
 
 export default function VolumeOnePage() {
   return (

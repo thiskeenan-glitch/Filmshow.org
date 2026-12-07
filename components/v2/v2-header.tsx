@@ -7,7 +7,7 @@ export function V2Header() {
       <nav aria-label="Filmshow navigation">
         <Link href="/#experience">Experience</Link>
         <Link href="/archive">Archive</Link>
-        <a href="https://filmfreeway.com/TheFilmShow" target="_blank" rel="noreferrer">Submit</a>
+        <Link href="/submit">Submit</Link>
         <Link href="/tickets" className="v2-header__ticket">Tickets</Link>
       </nav>
     </header>
